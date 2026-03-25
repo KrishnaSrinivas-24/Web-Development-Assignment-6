@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            max-width: 600px;
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        .button-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .btn {
+            flex: 1;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+            transition: background-color 0.3s ease;
+        }
+        .btn-primary {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .btn-primary:hover {
+            background-color: #45a049;
+        }
+        .info-box {
+            background-color: #f0f0f0;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+            line-height: 1.6;
+            color: #555;
+            font-size: 14px;
+        }
+        .info-box h3 {
+            margin-top: 0;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Employee Management System</h1>
+        <p class="subtitle">Search and retrieve employee information</p>
+        
+        <div class="button-group">
+            <a href="searchEmployee" class="btn btn-primary">Search Employee</a>
+        </div>
+
+        <div class="info-box">
+            <h3>How to Use:</h3>
+            <ul>
+                <li>Click on "Search Employee" button</li>
+                <li>Enter an Employee ID (Example: 101-108)</li>
+                <li>Click "Search" to retrieve the employee details</li>
+                <li>View complete employee information including name, department, and salary</li>
+            </ul>
+        </div>
+
+        <div class="info-box">
+            <h3>Sample Employee IDs:</h3>
+            <p>Try searching with these IDs: 101, 102, 103, 104, 105, 106, 107, 108</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            max-width: 700px;
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .btn {
+            padding: 15px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        .btn-primary {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .btn-primary:hover {
+            background-color: #45a049;
+        }
+        .btn-secondary {
+            background-color: #2196F3;
+            color: white;
+        }
+        .btn-secondary:hover {
+            background-color: #0b7dda;
+        }
+        .info-box {
+            background-color: #f0f0f0;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+            line-height: 1.6;
+            color: #555;
+            font-size: 14px;
+        }
+        .info-box h3 {
+            margin-top: 0;
+            color: #333;
+        }
+        .feature-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .feature-list li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Student Registration System</h1>
+        <p class="subtitle">Manage student registrations and records</p>
+        
+        <div class="button-group">
+            <a href="registerStudent" class="btn btn-primary">Register New Student</a>
+            <a href="viewStudents" class="btn btn-secondary">View All Students</a>
+        </div>
+
+        <div class="info-box">
+            <h3>System Features:</h3>
+            <ul class="feature-list">
+                <li>Register new students with complete information</li>
+                <li>Store data securely in database</li>
+                <li>View all registered students</li>
+                <li>Email validation and duplicate prevention</li>
+                <li>Automatic timestamp recording</li>
+                <li>User-friendly interface</li>
+            </ul>
+        </div>
+
+        <div class="info-box">
+            <h3>Registration Details Required:</h3>
+            <p>
+                • Full Name<br>
+                • Email Address<br>
+                • Phone Number<br>
+                • Date of Birth<br>
+                • Gender<br>
+                • Address<br>
+                • Course
+            </p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Maven build directories
+target/
+*.class
+*.jar
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Tomcat
+*.war
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE settings
+.project
+.classpath
+.settings/
+
+# Environment variables
+.env
